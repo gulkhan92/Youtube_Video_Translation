@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-video-translation"
+version = "0.1.0"
+description = "Production-ready YouTube video translation and dubbing pipeline with Streamlit UI."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "faster-whisper>=1.0.3",
+  "huggingface-hub>=0.24.0",
+  "numpy>=1.26.0",
+  "pydantic>=2.8.0",
+  "pydub>=0.25.1",
+  "python-dotenv>=1.0.1",
+  "sacremoses>=0.1.1",
+  "sentencepiece>=0.2.0",
+  "streamlit>=1.36.0",
+  "torch>=2.3.0",
+  "transformers>=4.43.0",
+  "TTS>=0.22.0",
+  "typer>=0.12.3",
+  "yt-dlp>=2024.7.9",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
