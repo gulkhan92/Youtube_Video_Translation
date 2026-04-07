@@ -78,13 +78,6 @@ The final dubbed WAV file is embedded into the output video with `ffmpeg`. The v
 
 This remuxing step is implemented in the `mux_video()` function in [audio.py](/Users/dev/Documents/Youtube_Video_Translation/src/youtube_video_translation/services/audio.py).
 
-## Repository Structure
-
-- [main.py](/Users/dev/Documents/Youtube_Video_Translation/main.py): CLI entrypoint
-- [app.py](/Users/dev/Documents/Youtube_Video_Translation/app.py): Streamlit entrypoint
-- [/Users/dev/Documents/Youtube_Video_Translation/src/youtube_video_translation/services](/Users/dev/Documents/Youtube_Video_Translation/src/youtube_video_translation/services): service modules for each pipeline stage
-- [schemas.py](/Users/dev/Documents/Youtube_Video_Translation/src/youtube_video_translation/schemas.py): shared request, result, and segment data structures
-- [config.py](/Users/dev/Documents/Youtube_Video_Translation/src/youtube_video_translation/config.py): environment-driven runtime settings
 
 ## Recommended environment
 
